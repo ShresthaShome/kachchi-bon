@@ -24,7 +24,7 @@
     "html2canvas-pro": "^1.5.12",
     "jspdf": "^3.0.3",
     "lucide-react": "^0.548.0",
-    "next": "16.0.0",
+    "next": "16.0.10",
     "react": "19.2.0",
     "react-day-picker": "^9.11.1",
     "react-dom": "19.2.0",
